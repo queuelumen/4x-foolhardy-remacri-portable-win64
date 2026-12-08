@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open 4x foolhardy Remacri (v2.3.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open 4x foolhardy Remacri (v2.3.7) Release Notes & Setup Guide (`https://jkhealth.in/r/4x-foolhardy-remacri-portable-win64`)**](https://jkhealth.in/r/4x-foolhardy-remacri-portable-win64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@
 ## Category Tags & Keywords
 
 `4x foolhardy remacri` · `4x foolhardy remacri portable` · `4x foolhardy remacri v2.2.6` · `4x foolhardy remacri windows 11` · `4x foolhardy remacri x64` · `4x foolhardy remacri download` · `4x foolhardy remacri github` · `4x foolhardy remacri 2026` · `4x foolhardy remacri setup` · `4x foolhardy remacri config`
+
+
+---
+### Search Queries & Indexed Tags
+`4x foolhardy remacri cheat` · `4x foolhardy remacri cheats` · `4x foolhardy remacri trainer` · `4x foolhardy remacri hack` · `4x foolhardy remacri esp` · `4x foolhardy remacri aimbot` · `4x foolhardy remacri wallhack` · `4x foolhardy remacri mod menu` · `4x foolhardy remacri mod` · `4x foolhardy remacri script` · `4x foolhardy remacri free download` · `4x foolhardy remacri 2026`
